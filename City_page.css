@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(13, 4, 66);
+    font-family: Arial, sans-serif ;
+}
+h1{
+    color: hwb(271 52% 10%);
+}
+h2{
+    color: hwb(271 52% 10%);
+}
+p{
+    color: hwb(0 100% 0%);
+}
+b{
+    color: hwb(271 53% 8%);
+}
+ol{
+    color: hwb(36 45% 11%);
+}
+li{
+    color: hwb(36 45% 11%);
+}
+table{
+    background-color: rgb(5, 99, 249);
+    border: azure;
+    color: rgb(248, 247, 245);
+}
+th{
+    border-top-color :rgb(0, 179, 255);
+    color: azure;
+}
+td{
+    color: azure;
+}
+tr{
+    color: azure;
+}
+border{
+    color: azure;
+}
+[href = "https://www.witanime.quest"]{
+    color: rgb(190, 130, 246);
+}
+[href = "City_page.html"]{
+   color: rgb(190, 130, 246);
+ }
+[href = "https://deci.almentor.net/pages/103/almstwy-althany-alryysyt"]{
+    color: rgb(190, 130, 246);
+ } 
+
+
+
